@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "SplitPDF": {
+      "commandName": "Project"
+    },
+    "Profile 1": {
+      "commandName": "Project",
+      "commandLineArgs": "\"D:\\Users\\lance.beacroft\\Downloads\\Jaguar_XF_X260_2L_3L_Diesel_2L_3L_Petrol_Workshop_Manual_201.pdf\""
+    }
+  }
+}
